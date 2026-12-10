@@ -1,60 +1,33 @@
-# student-portal-1
-Student Portal Full Stack Project
-Student Portal
+# Student Portal (`student-portal-1`)
 
-Project Description
+## Project Purpose
+Student Portal is a Full Stack Web Development project built to manage student profiles, course enrollments, and academic records with a clean frontend, Node.js/Express backend, and MySQL database.
 
-Student Portal is a Full Stack Web Development project designed to manage student information.
+## Technology Stack
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL
+- **Testing:** Node.js Built-in Test Runner (`node:test`)
+- **Version Control:** Git & GitHub
 
-Technology Stack
-
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Express.js
-- MySQL
-
-Prerequisites
-
-- Node.js
+## Prerequisites
+- Node.js (v18 or higher)
 - npm
 - Git
-- MySQL
+- MySQL / MySQL Workbench
 - Visual Studio Code
 
-Project Setup
-
-1. Clone the repository.
-2. Open the project folder.
-3. Install backend dependencies using "npm install".
-4. Start the server using "npm start".
-
-Database Setup
-
-1. Open MySQL Workbench.
-2. Create a database named student_portal.
-3. Execute the schema.sql file.
-4. Create the students table.
-
-Folder Structure
-
-student-portal/
+## Folder Structure
+```text
+student-portal-1/
 ├── frontend/
+│   └── ... (HTML, CSS, JS files)
 ├── backend/
-├── database/
-├── tests/
+│   ├── database/
+│   │   └── schema.sql
+│   ├── tests/
+│   │   └── api.test.js
+│   ├── package.json
+│   └── server.js
 ├── .gitignore
 └── README.md
-
-Testing
-
-Run the following command:
-
-"npm start"
-
-Open http://localhost:3000 to check the backend server.
-
-Author
-
-Full Stack Development Beginner Practical Project.
